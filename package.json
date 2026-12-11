@@ -1,0 +1,27 @@
+{
+  "name": "hoang-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/API/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/API/server.js",
+    "connect:google": "node --env-file-if-exists=.env scripts/connect-google.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check.js",
+    "reset:ids": "node --env-file-if-exists=.env scripts/reset-ids.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "googleapis": "^191.0.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "sharp": "^0.35.6",
+    "zod": "^4.0.0"
+  }
+}

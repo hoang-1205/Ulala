@@ -1,0 +1,41 @@
+.admin-main h1{font-size:clamp(1.8rem,3vw,2.6rem);margin:8px 0 12px}
+.admin-main .section-top{margin-bottom:18px}
+.admin-main .section-top h2{margin:0}
+.admin-main .section-top>.primary{flex-shrink:0}
+.sidebar{padding:16px 12px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
+.sidebar-label{font-size:.7rem;font-weight:750;letter-spacing:.08em;color:var(--muted);padding:10px 12px 4px}
+.sidebar button{font-size:.9rem;padding:12px;min-height:48px}
+.eyebrow{color:var(--primary);font-size:.75rem;font-weight:750;letter-spacing:.08em}
+.catalog-hint{font-size:.9rem;color:var(--muted);margin:0 0 24px}
+.connection-grid .section-top{flex-wrap:wrap;margin:0}
+.connection-grid .actions{margin-top:4px}
+.admin-recovery{padding:32px 12px;text-align:center}
+.admin-recovery h2{font-size:1.2rem}
+.admin-recovery p{max-width:550px;margin:12px auto 20px;overflow-wrap:anywhere}
+.admin-recovery .actions{justify-content:center}
+.table-wrap table{min-width:600px}
+.admin-filters input{min-width:180px}
+@media(max-width:760px){.sidebar{display:grid;grid-template-columns:1fr 1fr;overflow:visible;padding:8px;border-radius:12px}.sidebar button{white-space:normal;justify-content:center;text-align:center}.sidebar-label{display:none}.admin-main .section-top{flex-wrap:wrap}.admin-main .section-top>.primary{width:100%}.admin-main h1{font-size:1.9rem}.header-actions{flex-wrap:wrap}.header-actions .button{font-size:.8rem}.admin-filters input{flex-basis:100%}.admin-filters select{flex-basis:100%;width:100%}.admin-filters button{flex:1}.admin-recovery{padding:24px 0}.admin-recovery .actions>*{width:100%}}
+/* Native radios keep keyboard navigation while presenting clear status cards. */
+.status-options{border:0;padding:0;margin:4px 0;min-width:0}
+.status-options legend{font-size:.875rem;font-weight:700;margin-bottom:10px}
+.status-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.status-choice{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:13px;padding:15px 12px;cursor:pointer;background:var(--surface);transition:border-color .18s,background .18s}
+.status-choice:has(input:checked){border-color:var(--primary);background:var(--soft);box-shadow:inset 0 0 0 1px var(--primary)}
+.status-choice:focus-within{outline:3px solid var(--primary);outline-offset:3px}
+.status-choice input{accent-color:var(--primary);width:18px;height:18px;min-height:0;margin:0;flex-shrink:0}
+.status-choice strong,.status-choice small{display:block}
+.status-choice strong{font-size:.9rem}.status-choice small{font-size:.75rem;color:var(--muted);margin-top:5px;line-height:1.4}
+.drop-zone{position:relative;display:flex;flex-direction:column;align-items:center;gap:9px;padding:26px 20px;border:2px dashed var(--line);transition:background .18s,border-color .18s;overflow:hidden}
+.drop-zone svg{width:38px;height:38px;color:var(--primary);padding:7px;background:var(--soft);border-radius:10px}
+.drop-zone strong{font-size:1rem}.upload-hint{font-size:.8rem;color:var(--muted)}
+.drop-zone .file-picker-label{display:inline-flex;padding:9px 18px;background:var(--primary);color:var(--surface);font-weight:700;border-radius:9px;min-height:44px;align-items:center;margin-top:4px}
+.drop-zone .file-input{position:absolute;inset:0;opacity:0;width:100%;height:100%;max-width:none;margin:0;padding:0;cursor:pointer}
+.drop-zone:hover,.drop-zone.drag-over,.drop-zone:focus-within{background:var(--soft);border-color:var(--primary)}
+.drop-zone:focus-within{outline:3px solid var(--primary);outline-offset:4px}
+.drop-zone:has(input:disabled){opacity:.55;cursor:wait}.drop-zone input:disabled{cursor:wait}
+.upload-selection{font-size:.8rem;color:var(--muted);overflow-wrap:anywhere;max-width:100%}
+.image-preview{display:flex;gap:16px;align-items:center;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.image-preview img{width:100px;height:74px;object-fit:contain;border-radius:8px}
+#edit-form>.actions{padding-top:18px;border-top:1px solid var(--line);margin-top:4px}
+@media(max-width:600px){.status-grid{grid-template-columns:1fr}.status-choice{padding:13px}.drop-zone{padding:22px 14px}.drop-zone strong{font-size:.9rem}.image-preview{flex-wrap:wrap}}

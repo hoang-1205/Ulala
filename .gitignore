@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.runtime/
+coverage/
+*.log
+client_secret*.json
+*service-account*.json
+*service_account*.json
+*.pem
+*.p12
+*.key
+.secrets/
